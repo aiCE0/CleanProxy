@@ -1,0 +1,21 @@
+# Build outputs and local signing material
+/build/
+/dist/
+/logs/
+/signing/
+/device-test/
+
+# Local toolchains and downloaded reference material
+/toolchain/
+/downloads/
+/third_party/
+
+# No IDE files
+.idea/
+.gradle/
+*.iml
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
